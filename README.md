@@ -1,2 +1,2 @@
 # Bifurcations-Visualizer-
-A Differentia Equations Project on Bifurcations. Visualization, calculation, input, graphing. 
+A Differential Equations Project on Bifurcations. Visualization, calculation, input, graphing. 
